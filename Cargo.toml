@@ -1,0 +1,35 @@
+[workspace]
+resolver = "3"
+members = [
+  "crates/vectorizer-core",
+  "crates/vectorizer-cli",
+  "crates/vectorizer-ffi",
+  "crates/vectorizer-eval",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+
+[workspace.dependencies]
+thiserror = "2"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "bmp", "tiff", "webp"] }
+rayon = "1.10"
+nalgebra = "0.33"
+rand = "0.9"
+rand_xoshiro = "0.7"
+tiny-skia = "0.11"
+resvg = "0.45"
+usvg = "0.45"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+cbindgen = { version = "0.29", default-features = false }
+
+[profile.release]
+debug = 1
+lto = "thin"
+codegen-units = 4

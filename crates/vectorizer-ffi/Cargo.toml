@@ -1,0 +1,16 @@
+[package]
+name = "vectorizer-ffi"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+build = "build.rs"
+
+[lib]
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+vectorizer-core = { path = "../vectorizer-core" }
+
+[build-dependencies]
+cbindgen.workspace = true

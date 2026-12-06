@@ -1,0 +1,4008 @@
+{
+  "fixtures": [
+    {
+      "ceiling_mismatch": 0.017571449279785156,
+      "flags": null,
+      "groups": [
+        74,
+        74
+      ],
+      "name": "dial_high_unlimited_colors",
+      "pass": true,
+      "paths": [
+        80,
+        80
+      ],
+      "stages_ms": [
+        {
+          "ms": 2.077167,
+          "stage": "Preprocess"
+        },
+        {
+          "ms": 147.96175,
+          "stage": "Classify"
+        },
+        {
+          "ms": 1035.867959,
+          "stage": "Segment"
+        },
+        {
+          "ms": 6.640583,
+          "stage": "Trace"
+        },
+        {
+          "ms": 3547.5568329999996,
+          "stage": "Smooth"
+        },
+        {
+          "ms": 17.404166,
+          "stage": "Fit"
+        }
+      ],
+      "status": "ok",
+      "total_ms": 4765.756458,
+      "vs_reference": {
+        "dims": [
+          1024,
+          1024
+        ],
+        "max_l2": 0.0,
+        "mean_iou": 1.0,
+        "mean_l2": 0.0,
+        "mismatch_area": 0.0,
+        "p99_l2": 0.0,
+        "per_color_iou": [
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#c0c4c9"
+            ],
+            "our_color": "#c0c4c9",
+            "our_pixels": 93080,
+            "ref_color": "#c0c4c9",
+            "ref_pixels": 93080
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#bbbfc5"
+            ],
+            "our_color": "#bbbfc5",
+            "our_pixels": 48617,
+            "ref_color": "#bbbfc5",
+            "ref_pixels": 48617
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#b5b9bf"
+            ],
+            "our_color": "#b5b9bf",
+            "our_pixels": 61416,
+            "ref_color": "#b5b9bf",
+            "ref_pixels": 61416
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#adb2b8"
+            ],
+            "our_color": "#adb2b8",
+            "our_pixels": 12432,
+            "ref_color": "#adb2b8",
+            "ref_pixels": 12432
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#aaafb5"
+            ],
+            "our_color": "#aaafb5",
+            "our_pixels": 19357,
+            "ref_color": "#aaafb5",
+            "ref_pixels": 19357
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#37373d"
+            ],
+            "our_color": "#37373d",
+            "our_pixels": 20272,
+            "ref_color": "#37373d",
+            "ref_pixels": 20272
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#0a0a0c"
+            ],
+            "our_color": "#0a0a0c",
+            "our_pixels": 11793,
+            "ref_color": "#0a0a0c",
+            "ref_pixels": 11793
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#a5aab0"
+            ],
+            "our_color": "#a5aab0",
+            "our_pixels": 14518,
+            "ref_color": "#a5aab0",
+            "ref_pixels": 14518
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#f16743"
+            ],
+            "our_color": "#f16743",
+            "our_pixels": 7329,
+            "ref_color": "#f16743",
+            "ref_pixels": 7329
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#0d0d0f"
+            ],
+            "our_color": "#0d0d0f",
+            "our_pixels": 6031,
+            "ref_color": "#0d0d0f",
+            "ref_pixels": 6031
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#f7b09d"
+            ],
+            "our_color": "#f7b09d",
+            "our_pixels": 2992,
+            "ref_color": "#f7b09d",
+            "ref_pixels": 2992
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#323237"
+            ],
+            "our_color": "#323237",
+            "our_pixels": 6162,
+            "ref_color": "#323237",
+            "ref_pixels": 6162
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#9fa4aa"
+            ],
+            "our_color": "#9fa4aa",
+            "our_pixels": 13843,
+            "ref_color": "#9fa4aa",
+            "ref_pixels": 13843
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#edeff0"
+            ],
+            "our_color": "#edeff0",
+            "our_pixels": 2176,
+            "ref_color": "#edeff0",
+            "ref_pixels": 2176
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#dfe3e6"
+            ],
+            "our_color": "#dfe3e6",
+            "our_pixels": 3121,
+            "ref_color": "#dfe3e6",
+            "ref_pixels": 3121
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#f5a590"
+            ],
+            "our_color": "#f5a590",
+            "our_pixels": 8364,
+            "ref_color": "#f5a590",
+            "ref_pixels": 8364
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#f9f9fa"
+            ],
+            "our_color": "#f9f9fa",
+            "our_pixels": 2628,
+            "ref_color": "#f9f9fa",
+            "ref_pixels": 2628
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#f6aa96"
+            ],
+            "our_color": "#f6aa96",
+            "our_pixels": 2877,
+            "ref_color": "#f6aa96",
+            "ref_pixels": 2877
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#9ca1a7"
+            ],
+            "our_color": "#9ca1a7",
+            "our_pixels": 12571,
+            "ref_color": "#9ca1a7",
+            "ref_pixels": 12571
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#f4a18c"
+            ],
+            "our_color": "#f4a18c",
+            "our_pixels": 6314,
+            "ref_color": "#f4a18c",
+            "ref_pixels": 6314
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#ed603c"
+            ],
+            "our_color": "#ed603c",
+            "our_pixels": 288,
+            "ref_color": "#ed603c",
+            "ref_pixels": 288
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#2e2e32"
+            ],
+            "our_color": "#2e2e32",
+            "our_pixels": 4482,
+            "ref_color": "#2e2e32",
+            "ref_pixels": 4482
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#121214"
+            ],
+            "our_color": "#121214",
+            "our_pixels": 5214,
+            "ref_color": "#121214",
+            "ref_pixels": 5214
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#111114"
+            ],
+            "our_color": "#111114",
+            "our_pixels": 4416,
+            "ref_color": "#111114",
+            "ref_pixels": 4416
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#e95836"
+            ],
+            "our_color": "#e95836",
+            "our_pixels": 309,
+            "ref_color": "#e95836",
+            "ref_pixels": 309
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#f29781"
+            ],
+            "our_color": "#f29781",
+            "our_pixels": 9177,
+            "ref_color": "#f29781",
+            "ref_pixels": 9177
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#f1967f"
+            ],
+            "our_color": "#f1967f",
+            "our_pixels": 9430,
+            "ref_color": "#f1967f",
+            "ref_pixels": 9430
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#2c2c31"
+            ],
+            "our_color": "#2c2c31",
+            "our_pixels": 19070,
+            "ref_color": "#2c2c31",
+            "ref_pixels": 19070
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#979ca3"
+            ],
+            "our_color": "#979ca3",
+            "our_pixels": 14521,
+            "ref_color": "#979ca3",
+            "ref_pixels": 14521
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#e65231"
+            ],
+            "our_color": "#e65231",
+            "our_pixels": 1174,
+            "ref_color": "#e65231",
+            "ref_pixels": 1174
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#9399a0"
+            ],
+            "our_color": "#9399a0",
+            "our_pixels": 22523,
+            "ref_color": "#9399a0",
+            "ref_pixels": 22523
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#ef8c74"
+            ],
+            "our_color": "#ef8c74",
+            "our_pixels": 7096,
+            "ref_color": "#ef8c74",
+            "ref_pixels": 7096
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#ef8971"
+            ],
+            "our_color": "#ef8971",
+            "our_pixels": 8269,
+            "ref_color": "#ef8971",
+            "ref_pixels": 8269
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#e55030"
+            ],
+            "our_color": "#e55030",
+            "our_pixels": 1526,
+            "ref_color": "#e55030",
+            "ref_pixels": 1526
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#91969d"
+            ],
+            "our_color": "#91969d",
+            "our_pixels": 17969,
+            "ref_color": "#91969d",
+            "ref_pixels": 17969
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#ed8067"
+            ],
+            "our_color": "#ed8067",
+            "our_pixels": 9464,
+            "ref_color": "#ed8067",
+            "ref_pixels": 9464
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#ec7e66"
+            ],
+            "our_color": "#ec7e66",
+            "our_pixels": 6822,
+            "ref_color": "#ec7e66",
+            "ref_pixels": 6822
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#8c9199"
+            ],
+            "our_color": "#8c9199",
+            "our_pixels": 33189,
+            "ref_color": "#8c9199",
+            "ref_pixels": 33189
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#28282c"
+            ],
+            "our_color": "#28282c",
+            "our_pixels": 7375,
+            "ref_color": "#28282c",
+            "ref_pixels": 7375
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#8a9098"
+            ],
+            "our_color": "#8a9098",
+            "our_pixels": 34547,
+            "ref_color": "#8a9098",
+            "ref_pixels": 34547
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#ea755c"
+            ],
+            "our_color": "#ea755c",
+            "our_pixels": 6624,
+            "ref_color": "#ea755c",
+            "ref_pixels": 6624
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#ea745b"
+            ],
+            "our_color": "#ea745b",
+            "our_pixels": 6781,
+            "ref_color": "#ea745b",
+            "ref_pixels": 6781
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#e24a2a"
+            ],
+            "our_color": "#e24a2a",
+            "our_pixels": 3804,
+            "ref_color": "#e24a2a",
+            "ref_pixels": 3804
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#26262b"
+            ],
+            "our_color": "#26262b",
+            "our_pixels": 2457,
+            "ref_color": "#26262b",
+            "ref_pixels": 2457
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#161619"
+            ],
+            "our_color": "#161619",
+            "our_pixels": 2217,
+            "ref_color": "#161619",
+            "ref_pixels": 2217
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#e14829"
+            ],
+            "our_color": "#e14829",
+            "our_pixels": 4922,
+            "ref_color": "#e14829",
+            "ref_pixels": 4922
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#868c94"
+            ],
+            "our_color": "#868c94",
+            "our_pixels": 64268,
+            "ref_color": "#868c94",
+            "ref_pixels": 64268
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#e76a50"
+            ],
+            "our_color": "#e76a50",
+            "our_pixels": 15687,
+            "ref_color": "#e76a50",
+            "ref_pixels": 15687
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#18181c"
+            ],
+            "our_color": "#18181c",
+            "our_pixels": 3791,
+            "ref_color": "#18181c",
+            "ref_pixels": 3791
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#e45c41"
+            ],
+            "our_color": "#e45c41",
+            "our_pixels": 19672,
+            "ref_color": "#e45c41",
+            "ref_pixels": 19672
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#232326"
+            ],
+            "our_color": "#232326",
+            "our_pixels": 2544,
+            "ref_color": "#232326",
+            "ref_pixels": 2544
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#dd4123"
+            ],
+            "our_color": "#dd4123",
+            "our_pixels": 21835,
+            "ref_color": "#dd4123",
+            "ref_pixels": 21835
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#222226"
+            ],
+            "our_color": "#222226",
+            "our_pixels": 6537,
+            "ref_color": "#222226",
+            "ref_pixels": 6537
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#7d8288"
+            ],
+            "our_color": "#7d8288",
+            "our_pixels": 19242,
+            "ref_color": "#7d8288",
+            "ref_pixels": 19242
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#1a1a1d"
+            ],
+            "our_color": "#1a1a1d",
+            "our_pixels": 4948,
+            "ref_color": "#1a1a1d",
+            "ref_pixels": 4948
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#df4e32"
+            ],
+            "our_color": "#df4e32",
+            "our_pixels": 13002,
+            "ref_color": "#df4e32",
+            "ref_pixels": 13002
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#d8391c"
+            ],
+            "our_color": "#d8391c",
+            "our_pixels": 52165,
+            "ref_color": "#d8391c",
+            "ref_pixels": 52165
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#1e1e22"
+            ],
+            "our_color": "#1e1e22",
+            "our_pixels": 6218,
+            "ref_color": "#1e1e22",
+            "ref_pixels": 6218
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#1d1d21"
+            ],
+            "our_color": "#1d1d21",
+            "our_pixels": 5052,
+            "ref_color": "#1d1d21",
+            "ref_pixels": 5052
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#72777d"
+            ],
+            "our_color": "#72777d",
+            "our_pixels": 12384,
+            "ref_color": "#72777d",
+            "ref_pixels": 12384
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#19191c"
+            ],
+            "our_color": "#19191c",
+            "our_pixels": 3228,
+            "ref_color": "#19191c",
+            "ref_pixels": 3228
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#ca3016"
+            ],
+            "our_color": "#ca3016",
+            "our_pixels": 59161,
+            "ref_color": "#ca3016",
+            "ref_pixels": 59161
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#65696f"
+            ],
+            "our_color": "#65696f",
+            "our_pixels": 14834,
+            "ref_color": "#65696f",
+            "ref_pixels": 14834
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#232327"
+            ],
+            "our_color": "#232327",
+            "our_pixels": 3550,
+            "ref_color": "#232327",
+            "ref_pixels": 3550
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#151518"
+            ],
+            "our_color": "#151518",
+            "our_pixels": 3124,
+            "ref_color": "#151518",
+            "ref_pixels": 3124
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#141416"
+            ],
+            "our_color": "#141416",
+            "our_pixels": 3475,
+            "ref_color": "#141416",
+            "ref_pixels": 3475
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#bb2710"
+            ],
+            "our_color": "#bb2710",
+            "our_pixels": 46251,
+            "ref_color": "#bb2710",
+            "ref_pixels": 46251
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#27272c"
+            ],
+            "our_color": "#27272c",
+            "our_pixels": 4303,
+            "ref_color": "#27272c",
+            "ref_pixels": 4303
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#111113"
+            ],
+            "our_color": "#111113",
+            "our_pixels": 3505,
+            "ref_color": "#111113",
+            "ref_pixels": 3505
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#0e0e10"
+            ],
+            "our_color": "#0e0e10",
+            "our_pixels": 5422,
+            "ref_color": "#0e0e10",
+            "ref_pixels": 5422
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#56595e"
+            ],
+            "our_color": "#56595e",
+            "our_pixels": 10631,
+            "ref_color": "#56595e",
+            "ref_pixels": 10631
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#ad200b"
+            ],
+            "our_color": "#ad200b",
+            "our_pixels": 23989,
+            "ref_color": "#ad200b",
+            "ref_pixels": 23989
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#0c0c0d"
+            ],
+            "our_color": "#0c0c0d",
+            "our_pixels": 5440,
+            "ref_color": "#0c0c0d",
+            "ref_pixels": 5440
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#080809"
+            ],
+            "our_color": "#080809",
+            "our_pixels": 14759,
+            "ref_color": "#080809",
+            "ref_pixels": 14759
+          },
+          {
+            "background": true,
+            "iou": null,
+            "mapped": [
+              "none"
+            ],
+            "our_color": "none",
+            "our_pixels": 0,
+            "ref_color": "none",
+            "ref_pixels": 0
+          }
+        ]
+      },
+      "vs_source": {
+        "dims": [
+          1024,
+          1024
+        ],
+        "max_l2": 144.93101501464844,
+        "mean_iou": 0.4507352145319336,
+        "mean_l2": 4.489456608621481,
+        "mismatch_area": 0.017571449279785156,
+        "p99_l2": 46.78675079345703,
+        "per_color_iou": [
+          {
+            "background": false,
+            "iou": 0.9594434074325471,
+            "mapped": [
+              "#c0c4c9"
+            ],
+            "our_color": "#c0c4c9",
+            "our_pixels": 91672,
+            "ref_color": "#c0c4c9",
+            "ref_pixels": 93080
+          },
+          {
+            "background": false,
+            "iou": 0.7963622317019918,
+            "mapped": [
+              "#bbbfc5"
+            ],
+            "our_color": "#bbbfc5",
+            "our_pixels": 58342,
+            "ref_color": "#bbbfc5",
+            "ref_pixels": 48617
+          },
+          {
+            "background": false,
+            "iou": 0.7178956966312259,
+            "mapped": [
+              "#b5b9bf"
+            ],
+            "our_color": "#b5b9bf",
+            "our_pixels": 44092,
+            "ref_color": "#b5b9bf",
+            "ref_pixels": 61416
+          },
+          {
+            "background": false,
+            "iou": 0.31790446618767376,
+            "mapped": [
+              "#adb2b8"
+            ],
+            "our_color": "#adb2b8",
+            "our_pixels": 24070,
+            "ref_color": "#adb2b8",
+            "ref_pixels": 12432
+          },
+          {
+            "background": false,
+            "iou": 0.27312457247092803,
+            "mapped": [
+              "#aaafb5"
+            ],
+            "our_color": "#aaafb5",
+            "our_pixels": 14144,
+            "ref_color": "#aaafb5",
+            "ref_pixels": 19357
+          },
+          {
+            "background": false,
+            "iou": 0.8555625636795886,
+            "mapped": [
+              "#37373d"
+            ],
+            "our_color": "#37373d",
+            "our_pixels": 17973,
+            "ref_color": "#37373d",
+            "ref_pixels": 20272
+          },
+          {
+            "background": false,
+            "iou": 0.5037702841286119,
+            "mapped": [
+              "#0a0a0c"
+            ],
+            "our_color": "#0a0a0c",
+            "our_pixels": 13135,
+            "ref_color": "#0a0a0c",
+            "ref_pixels": 11793
+          },
+          {
+            "background": false,
+            "iou": 0.38042244915772017,
+            "mapped": [
+              "#a5aab0"
+            ],
+            "our_color": "#a5aab0",
+            "our_pixels": 17113,
+            "ref_color": "#a5aab0",
+            "ref_pixels": 14518
+          },
+          {
+            "background": false,
+            "iou": 0.8819047619047619,
+            "mapped": [
+              "#f16743"
+            ],
+            "our_color": "#f16743",
+            "our_pixels": 6503,
+            "ref_color": "#f16743",
+            "ref_pixels": 7329
+          },
+          {
+            "background": false,
+            "iou": 0.33691665612748195,
+            "mapped": [
+              "#0d0d0f"
+            ],
+            "our_color": "#0d0d0f",
+            "our_pixels": 4540,
+            "ref_color": "#0d0d0f",
+            "ref_pixels": 6031
+          },
+          {
+            "background": false,
+            "iou": 0.7933351249664069,
+            "mapped": [
+              "#f7b09d"
+            ],
+            "our_color": "#f7b09d",
+            "our_pixels": 3681,
+            "ref_color": "#f7b09d",
+            "ref_pixels": 2992
+          },
+          {
+            "background": false,
+            "iou": 0.6126344653026787,
+            "mapped": [
+              "#323237"
+            ],
+            "our_color": "#323237",
+            "our_pixels": 9129,
+            "ref_color": "#323237",
+            "ref_pixels": 6162
+          },
+          {
+            "background": false,
+            "iou": 0.31954034574870216,
+            "mapped": [
+              "#9fa4aa"
+            ],
+            "our_color": "#9fa4aa",
+            "our_pixels": 12338,
+            "ref_color": "#9fa4aa",
+            "ref_pixels": 13843
+          },
+          {
+            "background": false,
+            "iou": 0.7320040554241297,
+            "mapped": [
+              "#edeff0"
+            ],
+            "our_color": "#edeff0",
+            "our_pixels": 2949,
+            "ref_color": "#edeff0",
+            "ref_pixels": 2176
+          },
+          {
+            "background": false,
+            "iou": 0.8644338118022329,
+            "mapped": [
+              "#dfe3e6"
+            ],
+            "our_color": "#dfe3e6",
+            "our_pixels": 2724,
+            "ref_color": "#dfe3e6",
+            "ref_pixels": 3121
+          },
+          {
+            "background": false,
+            "iou": 0.23020717721050685,
+            "mapped": [
+              "#f5a590"
+            ],
+            "our_color": "#f5a590",
+            "our_pixels": 4937,
+            "ref_color": "#f5a590",
+            "ref_pixels": 8364
+          },
+          {
+            "background": false,
+            "iou": 0.8569798402434385,
+            "mapped": [
+              "#f9f9fa"
+            ],
+            "our_color": "#f9f9fa",
+            "our_pixels": 2254,
+            "ref_color": "#f9f9fa",
+            "ref_pixels": 2628
+          },
+          {
+            "background": false,
+            "iou": 0.4504987070557813,
+            "mapped": [
+              "#f6aa96"
+            ],
+            "our_color": "#f6aa96",
+            "our_pixels": 4976,
+            "ref_color": "#f6aa96",
+            "ref_pixels": 2877
+          },
+          {
+            "background": false,
+            "iou": 0.36676677713338857,
+            "mapped": [
+              "#9ca1a7"
+            ],
+            "our_color": "#9ca1a7",
+            "our_pixels": 13824,
+            "ref_color": "#9ca1a7",
+            "ref_pixels": 12571
+          },
+          {
+            "background": false,
+            "iou": 0.369960167103857,
+            "mapped": [
+              "#f4a18c"
+            ],
+            "our_color": "#f4a18c",
+            "our_pixels": 7787,
+            "ref_color": "#f4a18c",
+            "ref_pixels": 6314
+          },
+          {
+            "background": false,
+            "iou": 0.22153574580759047,
+            "mapped": [
+              "#ed603c"
+            ],
+            "our_color": "#ed603c",
+            "our_pixels": 1096,
+            "ref_color": "#ed603c",
+            "ref_pixels": 288
+          },
+          {
+            "background": false,
+            "iou": 0.17412262156448202,
+            "mapped": [
+              "#2e2e32"
+            ],
+            "our_color": "#2e2e32",
+            "our_pixels": 9402,
+            "ref_color": "#2e2e32",
+            "ref_pixels": 4482
+          },
+          {
+            "background": false,
+            "iou": 0.09955018939393939,
+            "mapped": [
+              "#121214"
+            ],
+            "our_color": "#121214",
+            "our_pixels": 4075,
+            "ref_color": "#121214",
+            "ref_pixels": 5214
+          },
+          {
+            "background": false,
+            "iou": 0.0973987874046548,
+            "mapped": [
+              "#111114"
+            ],
+            "our_color": "#111114",
+            "our_pixels": 1195,
+            "ref_color": "#111114",
+            "ref_pixels": 4416
+          },
+          {
+            "background": false,
+            "iou": 0.06375743836780957,
+            "mapped": [
+              "#e95836"
+            ],
+            "our_color": "#e95836",
+            "our_pixels": 3445,
+            "ref_color": "#e95836",
+            "ref_pixels": 309
+          },
+          {
+            "background": false,
+            "iou": 0.3335778739637591,
+            "mapped": [
+              "#f29781"
+            ],
+            "our_color": "#f29781",
+            "our_pixels": 9001,
+            "ref_color": "#f29781",
+            "ref_pixels": 9177
+          },
+          {
+            "background": false,
+            "iou": 0.27390936369931523,
+            "mapped": [
+              "#f1967f"
+            ],
+            "our_color": "#f1967f",
+            "our_pixels": 7127,
+            "ref_color": "#f1967f",
+            "ref_pixels": 9430
+          },
+          {
+            "background": false,
+            "iou": 0.49153106860785994,
+            "mapped": [
+              "#2c2c31"
+            ],
+            "our_color": "#2c2c31",
+            "our_pixels": 12279,
+            "ref_color": "#2c2c31",
+            "ref_pixels": 19070
+          },
+          {
+            "background": false,
+            "iou": 0.3964716410278263,
+            "mapped": [
+              "#979ca3"
+            ],
+            "our_color": "#979ca3",
+            "our_pixels": 18250,
+            "ref_color": "#979ca3",
+            "ref_pixels": 14521
+          },
+          {
+            "background": false,
+            "iou": 0.2732592159157402,
+            "mapped": [
+              "#e65231"
+            ],
+            "our_color": "#e65231",
+            "our_pixels": 1002,
+            "ref_color": "#e65231",
+            "ref_pixels": 1174
+          },
+          {
+            "background": false,
+            "iou": 0.2859082094376212,
+            "mapped": [
+              "#9399a0"
+            ],
+            "our_color": "#9399a0",
+            "our_pixels": 17263,
+            "ref_color": "#9399a0",
+            "ref_pixels": 22523
+          },
+          {
+            "background": false,
+            "iou": 0.383151718357083,
+            "mapped": [
+              "#ef8c74"
+            ],
+            "our_color": "#ef8c74",
+            "our_pixels": 9405,
+            "ref_color": "#ef8c74",
+            "ref_pixels": 7096
+          },
+          {
+            "background": false,
+            "iou": 0.3392670157068063,
+            "mapped": [
+              "#ef8971"
+            ],
+            "our_color": "#ef8971",
+            "our_pixels": 8358,
+            "ref_color": "#ef8971",
+            "ref_pixels": 8269
+          },
+          {
+            "background": false,
+            "iou": 0.3575029081039163,
+            "mapped": [
+              "#e55030"
+            ],
+            "our_color": "#e55030",
+            "our_pixels": 1975,
+            "ref_color": "#e55030",
+            "ref_pixels": 1526
+          },
+          {
+            "background": false,
+            "iou": 0.3936781609195402,
+            "mapped": [
+              "#91969d"
+            ],
+            "our_color": "#91969d",
+            "our_pixels": 26651,
+            "ref_color": "#91969d",
+            "ref_pixels": 17969
+          },
+          {
+            "background": false,
+            "iou": 0.28896780668570987,
+            "mapped": [
+              "#ed8067"
+            ],
+            "our_color": "#ed8067",
+            "our_pixels": 7232,
+            "ref_color": "#ed8067",
+            "ref_pixels": 9464
+          },
+          {
+            "background": false,
+            "iou": 0.3696626131480296,
+            "mapped": [
+              "#ec7e66"
+            ],
+            "our_color": "#ec7e66",
+            "our_pixels": 8158,
+            "ref_color": "#ec7e66",
+            "ref_pixels": 6822
+          },
+          {
+            "background": false,
+            "iou": 0.30442936614969657,
+            "mapped": [
+              "#8c9199"
+            ],
+            "our_color": "#8c9199",
+            "our_pixels": 28714,
+            "ref_color": "#8c9199",
+            "ref_pixels": 33189
+          },
+          {
+            "background": false,
+            "iou": 0.31281341864084383,
+            "mapped": [
+              "#28282c"
+            ],
+            "our_color": "#28282c",
+            "our_pixels": 7809,
+            "ref_color": "#28282c",
+            "ref_pixels": 7375
+          },
+          {
+            "background": false,
+            "iou": 0.33272367017222987,
+            "mapped": [
+              "#8a9098"
+            ],
+            "our_color": "#8a9098",
+            "our_pixels": 35405,
+            "ref_color": "#8a9098",
+            "ref_pixels": 34547
+          },
+          {
+            "background": false,
+            "iou": 0.341824644549763,
+            "mapped": [
+              "#ea755c"
+            ],
+            "our_color": "#ea755c",
+            "our_pixels": 6966,
+            "ref_color": "#ea755c",
+            "ref_pixels": 6624
+          },
+          {
+            "background": false,
+            "iou": 0.3207582759596341,
+            "mapped": [
+              "#ea745b"
+            ],
+            "our_color": "#ea745b",
+            "our_pixels": 7223,
+            "ref_color": "#ea745b",
+            "ref_pixels": 6781
+          },
+          {
+            "background": false,
+            "iou": 0.23770824867939863,
+            "mapped": [
+              "#e24a2a"
+            ],
+            "our_color": "#e24a2a",
+            "our_pixels": 5334,
+            "ref_color": "#e24a2a",
+            "ref_pixels": 3804
+          },
+          {
+            "background": false,
+            "iou": 0.17584211307315625,
+            "mapped": [
+              "#26262b"
+            ],
+            "our_color": "#26262b",
+            "our_pixels": 5467,
+            "ref_color": "#26262b",
+            "ref_pixels": 2457
+          },
+          {
+            "background": false,
+            "iou": 0.19121532364597094,
+            "mapped": [
+              "#161619"
+            ],
+            "our_color": "#161619",
+            "our_pixels": 4997,
+            "ref_color": "#161619",
+            "ref_pixels": 2217
+          },
+          {
+            "background": false,
+            "iou": 0.2720972097209721,
+            "mapped": [
+              "#e14829"
+            ],
+            "our_color": "#e14829",
+            "our_pixels": 9211,
+            "ref_color": "#e14829",
+            "ref_pixels": 4922
+          },
+          {
+            "background": false,
+            "iou": 0.8513391868958902,
+            "mapped": [
+              "#868c94"
+            ],
+            "our_color": "#868c94",
+            "our_pixels": 61188,
+            "ref_color": "#868c94",
+            "ref_pixels": 64268
+          },
+          {
+            "background": false,
+            "iou": 0.8462455303933254,
+            "mapped": [
+              "#e76a50"
+            ],
+            "our_color": "#e76a50",
+            "our_pixels": 16842,
+            "ref_color": "#e76a50",
+            "ref_pixels": 15687
+          },
+          {
+            "background": false,
+            "iou": 0.12543073742246727,
+            "mapped": [
+              "#18181c"
+            ],
+            "our_color": "#18181c",
+            "our_pixels": 2741,
+            "ref_color": "#18181c",
+            "ref_pixels": 3791
+          },
+          {
+            "background": false,
+            "iou": 0.7811250063287934,
+            "mapped": [
+              "#e45c41"
+            ],
+            "our_color": "#e45c41",
+            "our_pixels": 15507,
+            "ref_color": "#e45c41",
+            "ref_pixels": 19672
+          },
+          {
+            "background": false,
+            "iou": 0.04710535778496944,
+            "mapped": [
+              "#232326"
+            ],
+            "our_color": "#232326",
+            "our_pixels": 368,
+            "ref_color": "#232326",
+            "ref_pixels": 2544
+          },
+          {
+            "background": false,
+            "iou": 0.7697070249271609,
+            "mapped": [
+              "#dd4123"
+            ],
+            "our_color": "#dd4123",
+            "our_pixels": 21898,
+            "ref_color": "#dd4123",
+            "ref_pixels": 21835
+          },
+          {
+            "background": false,
+            "iou": 0.3414147460840068,
+            "mapped": [
+              "#222226"
+            ],
+            "our_color": "#222226",
+            "our_pixels": 6908,
+            "ref_color": "#222226",
+            "ref_pixels": 6537
+          },
+          {
+            "background": false,
+            "iou": 0.8902340188430756,
+            "mapped": [
+              "#7d8288"
+            ],
+            "our_color": "#7d8288",
+            "our_pixels": 18075,
+            "ref_color": "#7d8288",
+            "ref_pixels": 19242
+          },
+          {
+            "background": false,
+            "iou": 0.31338256250809693,
+            "mapped": [
+              "#1a1a1d"
+            ],
+            "our_color": "#1a1a1d",
+            "our_pixels": 5190,
+            "ref_color": "#1a1a1d",
+            "ref_pixels": 4948
+          },
+          {
+            "background": false,
+            "iou": 0.6483491461100569,
+            "mapped": [
+              "#df4e32"
+            ],
+            "our_color": "#df4e32",
+            "our_pixels": 8715,
+            "ref_color": "#df4e32",
+            "ref_pixels": 13002
+          },
+          {
+            "background": false,
+            "iou": 0.9158004739955586,
+            "mapped": [
+              "#d8391c"
+            ],
+            "our_color": "#d8391c",
+            "our_pixels": 50497,
+            "ref_color": "#d8391c",
+            "ref_pixels": 52165
+          },
+          {
+            "background": false,
+            "iou": 0.3151831322682317,
+            "mapped": [
+              "#1e1e22"
+            ],
+            "our_color": "#1e1e22",
+            "our_pixels": 5883,
+            "ref_color": "#1e1e22",
+            "ref_pixels": 6218
+          },
+          {
+            "background": false,
+            "iou": 0.2994256541161455,
+            "mapped": [
+              "#1d1d21"
+            ],
+            "our_color": "#1d1d21",
+            "our_pixels": 5129,
+            "ref_color": "#1d1d21",
+            "ref_pixels": 5052
+          },
+          {
+            "background": false,
+            "iou": 0.840893517884062,
+            "mapped": [
+              "#72777d"
+            ],
+            "our_color": "#72777d",
+            "our_pixels": 14482,
+            "ref_color": "#72777d",
+            "ref_pixels": 12384
+          },
+          {
+            "background": false,
+            "iou": 0.12030947775628627,
+            "mapped": [
+              "#19191c"
+            ],
+            "our_color": "#19191c",
+            "our_pixels": 2564,
+            "ref_color": "#19191c",
+            "ref_pixels": 3228
+          },
+          {
+            "background": false,
+            "iou": 0.9188531332359705,
+            "mapped": [
+              "#ca3016"
+            ],
+            "our_color": "#ca3016",
+            "our_pixels": 55147,
+            "ref_color": "#ca3016",
+            "ref_pixels": 59161
+          },
+          {
+            "background": false,
+            "iou": 0.8852557673019057,
+            "mapped": [
+              "#65696f"
+            ],
+            "our_color": "#65696f",
+            "our_pixels": 13360,
+            "ref_color": "#65696f",
+            "ref_pixels": 14834
+          },
+          {
+            "background": false,
+            "iou": 0.19426444229973805,
+            "mapped": [
+              "#232327"
+            ],
+            "our_color": "#232327",
+            "our_pixels": 5112,
+            "ref_color": "#232327",
+            "ref_pixels": 3550
+          },
+          {
+            "background": false,
+            "iou": 0.13259775454897407,
+            "mapped": [
+              "#151518"
+            ],
+            "our_color": "#151518",
+            "our_pixels": 2727,
+            "ref_color": "#151518",
+            "ref_pixels": 3124
+          },
+          {
+            "background": false,
+            "iou": 0.129449368008136,
+            "mapped": [
+              "#141416"
+            ],
+            "our_color": "#141416",
+            "our_pixels": 4299,
+            "ref_color": "#141416",
+            "ref_pixels": 3475
+          },
+          {
+            "background": false,
+            "iou": 0.8690478603717744,
+            "mapped": [
+              "#bb2710"
+            ],
+            "our_color": "#bb2710",
+            "our_pixels": 45951,
+            "ref_color": "#bb2710",
+            "ref_pixels": 46251
+          },
+          {
+            "background": false,
+            "iou": 0.129603510421564,
+            "mapped": [
+              "#27272c"
+            ],
+            "our_color": "#27272c",
+            "our_pixels": 2905,
+            "ref_color": "#27272c",
+            "ref_pixels": 4303
+          },
+          {
+            "background": false,
+            "iou": 0.20873163076045084,
+            "mapped": [
+              "#111113"
+            ],
+            "our_color": "#111113",
+            "our_pixels": 4967,
+            "ref_color": "#111113",
+            "ref_pixels": 3505
+          },
+          {
+            "background": false,
+            "iou": 0.1604140944059265,
+            "mapped": [
+              "#0e0e10"
+            ],
+            "our_color": "#0e0e10",
+            "our_pixels": 6796,
+            "ref_color": "#0e0e10",
+            "ref_pixels": 5422
+          },
+          {
+            "background": false,
+            "iou": 0.9361740381157857,
+            "mapped": [
+              "#56595e"
+            ],
+            "our_color": "#56595e",
+            "our_pixels": 10907,
+            "ref_color": "#56595e",
+            "ref_pixels": 10631
+          },
+          {
+            "background": false,
+            "iou": 0.8662983023737686,
+            "mapped": [
+              "#ad200b"
+            ],
+            "our_color": "#ad200b",
+            "our_pixels": 27351,
+            "ref_color": "#ad200b",
+            "ref_pixels": 23989
+          },
+          {
+            "background": false,
+            "iou": 0.14704810495626822,
+            "mapped": [
+              "#0c0c0d"
+            ],
+            "our_color": "#0c0c0d",
+            "our_pixels": 7150,
+            "ref_color": "#0c0c0d",
+            "ref_pixels": 5440
+          },
+          {
+            "background": false,
+            "iou": 0.7183900851276915,
+            "mapped": [
+              "#080809"
+            ],
+            "our_color": "#080809",
+            "our_pixels": 12694,
+            "ref_color": "#080809",
+            "ref_pixels": 14759
+          },
+          {
+            "background": true,
+            "iou": null,
+            "mapped": [
+              "none"
+            ],
+            "our_color": "none",
+            "our_pixels": 0,
+            "ref_color": "none",
+            "ref_pixels": 0
+          }
+        ]
+      }
+    },
+    {
+      "ceiling_mismatch": 0.1202046875,
+      "flags": null,
+      "groups": [
+        129,
+        8
+      ],
+      "name": "landscape_8colors",
+      "pass": false,
+      "paths": [
+        132,
+        30
+      ],
+      "stages_ms": [
+        {
+          "ms": 1.320875,
+          "stage": "Preprocess"
+        },
+        {
+          "ms": 167.080833,
+          "stage": "Classify"
+        },
+        {
+          "ms": 750.790417,
+          "stage": "Segment"
+        },
+        {
+          "ms": 10.908707999999999,
+          "stage": "Trace"
+        },
+        {
+          "ms": 985.491875,
+          "stage": "Smooth"
+        },
+        {
+          "ms": 28.318584,
+          "stage": "Fit"
+        }
+      ],
+      "status": "ok",
+      "total_ms": 1955.0088329999999,
+      "vs_reference": {
+        "dims": [
+          800,
+          800
+        ],
+        "max_l2": 128.6934356689453,
+        "mean_iou": 0.8345806095756809,
+        "mean_l2": 19.662726970663666,
+        "mismatch_area": 0.1461765625,
+        "p99_l2": 74.49160766601562,
+        "per_color_iou": [
+          {
+            "background": false,
+            "iou": 0.8101939752197146,
+            "mapped": [
+              "#32507f",
+              "#3a537f",
+              "#42567e",
+              "#49597e",
+              "#515c7d",
+              "#3c4962",
+              "#414e67",
+              "#414e68",
+              "#4f5e77",
+              "#495770",
+              "#435169",
+              "#3d4b62",
+              "#555b63",
+              "#4a515a"
+            ],
+            "our_color": "#495770",
+            "our_pixels": 132704,
+            "ref_color": "#445575",
+            "ref_pixels": 144739
+          },
+          {
+            "background": false,
+            "iou": 0.8243800449605722,
+            "mapped": [
+              "#585f7d",
+              "#60617c",
+              "#67647b",
+              "#6f677b",
+              "#776a7a",
+              "#5e6786",
+              "#676c89",
+              "#646a88",
+              "#6a6e8a",
+              "#6f708c",
+              "#71728c",
+              "#76748e",
+              "#77758e",
+              "#6d7d99",
+              "#677692",
+              "#61708b",
+              "#5b6a85",
+              "#55647e",
+              "#74777b",
+              "#6a6f73",
+              "#60656b"
+            ],
+            "our_color": "#676c89",
+            "our_pixels": 165979,
+            "ref_color": "#676c85",
+            "ref_pixels": 147278
+          },
+          {
+            "background": false,
+            "iou": 0.7984212946405763,
+            "mapped": [
+              "#85757f",
+              "#7e6d79",
+              "#927e83",
+              "#857079",
+              "#877079",
+              "#907579",
+              "#8d7378",
+              "#9d8180",
+              "#957578",
+              "#9a7878",
+              "#9c7977",
+              "#a47c77",
+              "#a37b76",
+              "#ab7e76",
+              "#878989",
+              "#7d7f81"
+            ],
+            "our_color": "#907579",
+            "our_pixels": 63065,
+            "ref_color": "#91767a",
+            "ref_pixels": 77737
+          },
+          {
+            "background": false,
+            "iou": 0.8989135885007521,
+            "mapped": [
+              "#a08887",
+              "#ab918b",
+              "#b49990",
+              "#b4978d",
+              "#bb9f93",
+              "#948aa3",
+              "#9a8da2",
+              "#9d8ea2",
+              "#a090a1",
+              "#a592a0",
+              "#ab949f",
+              "#b0ada5",
+              "#a9a7a1",
+              "#a1a09c",
+              "#999895",
+              "#909190"
+            ],
+            "our_color": "#a090a1",
+            "our_pixels": 58512,
+            "ref_color": "#a1909d",
+            "ref_pixels": 55100
+          },
+          {
+            "background": false,
+            "iou": 0.8237720352204867,
+            "mapped": [
+              "#aa867f",
+              "#b0887f",
+              "#b59186",
+              "#bc9284",
+              "#c39b8a",
+              "#c59c8a",
+              "#b08075",
+              "#bc8d7d",
+              "#b38175",
+              "#c08876",
+              "#ba8475",
+              "#cb957f",
+              "#cf9981",
+              "#c18674",
+              "#c98974",
+              "#d29076",
+              "#d08c73",
+              "#dd9d7d",
+              "#dc9878",
+              "#d79073"
+            ],
+            "our_color": "#c08876",
+            "our_pixels": 52781,
+            "ref_color": "#c48b78",
+            "ref_pixels": 48918
+          },
+          {
+            "background": false,
+            "iou": 0.7759959456279751,
+            "mapped": [
+              "#c3a495",
+              "#c8ab9a",
+              "#cfb09c",
+              "#d2b19c",
+              "#d8b9a2",
+              "#e1c1a6",
+              "#d1a58f",
+              "#d0a690",
+              "#deb69b",
+              "#dcb49a",
+              "#d9ad94",
+              "#d59f86",
+              "#dcac90",
+              "#e8bb9b",
+              "#e0a686",
+              "#ebc09e",
+              "#e4af8e",
+              "#e3a987",
+              "#e7b390",
+              "#e8b794",
+              "#edc3a0",
+              "#e1a17e",
+              "#b7b4aa"
+            ],
+            "our_color": "#d9ad94",
+            "our_pixels": 45598,
+            "ref_color": "#dbb195",
+            "ref_pixels": 52524
+          },
+          {
+            "background": false,
+            "iou": 0.8642478302796528,
+            "mapped": [
+              "#e7caac",
+              "#f0d3b2",
+              "#f6ddba",
+              "#efcaa6",
+              "#efcaa7",
+              "#fae5c0",
+              "#fdf6dc",
+              "#f3d1ac",
+              "#f5d8b2"
+            ],
+            "our_color": "#fae5c0",
+            "our_pixels": 40432,
+            "ref_color": "#f6e0c0",
+            "ref_pixels": 36897
+          },
+          {
+            "background": false,
+            "iou": 0.8807201621557171,
+            "mapped": [
+              "#313e57",
+              "#36435c",
+              "#37445d",
+              "#36455b",
+              "#313e54",
+              "#2b384e",
+              "#253247",
+              "#1f2c40",
+              "#182639",
+              "#3f4650"
+            ],
+            "our_color": "#2b384e",
+            "our_pixels": 80929,
+            "ref_color": "#28364b",
+            "ref_pixels": 76807
+          },
+          {
+            "background": true,
+            "iou": null,
+            "mapped": [
+              "none"
+            ],
+            "our_color": "none",
+            "our_pixels": 0,
+            "ref_color": "none",
+            "ref_pixels": 0
+          }
+        ]
+      },
+      "vs_source": {
+        "dims": [
+          800,
+          800
+        ],
+        "max_l2": 125.40335083007812,
+        "mean_iou": 0.290648063908497,
+        "mean_l2": 9.773928656527028,
+        "mismatch_area": 0.0697265625,
+        "p99_l2": 72.04165649414062,
+        "per_color_iou": [
+          {
+            "background": false,
+            "iou": 0.6197794854660875,
+            "mapped": [
+              "#32507f"
+            ],
+            "our_color": "#32507f",
+            "our_pixels": 12130,
+            "ref_color": "#32507f",
+            "ref_pixels": 12110
+          },
+          {
+            "background": false,
+            "iou": 0.4182513545097206,
+            "mapped": [
+              "#3a537f"
+            ],
+            "our_color": "#3a537f",
+            "our_pixels": 13613,
+            "ref_color": "#3a537f",
+            "ref_pixels": 13087
+          },
+          {
+            "background": false,
+            "iou": 0.3895871708744176,
+            "mapped": [
+              "#42567e"
+            ],
+            "our_color": "#42567e",
+            "our_pixels": 12665,
+            "ref_color": "#42567e",
+            "ref_pixels": 12984
+          },
+          {
+            "background": false,
+            "iou": 0.40607086313260904,
+            "mapped": [
+              "#49597e"
+            ],
+            "our_color": "#49597e",
+            "our_pixels": 12297,
+            "ref_color": "#49597e",
+            "ref_pixels": 13458
+          },
+          {
+            "background": false,
+            "iou": 0.36736386798601645,
+            "mapped": [
+              "#515c7d"
+            ],
+            "our_color": "#515c7d",
+            "our_pixels": 10627,
+            "ref_color": "#515c7d",
+            "ref_pixels": 12450
+          },
+          {
+            "background": false,
+            "iou": 0.387040174249758,
+            "mapped": [
+              "#585f7d"
+            ],
+            "our_color": "#585f7d",
+            "our_pixels": 10425,
+            "ref_color": "#585f7d",
+            "ref_pixels": 12500
+          },
+          {
+            "background": false,
+            "iou": 0.4286044629436929,
+            "mapped": [
+              "#60617c"
+            ],
+            "our_color": "#60617c",
+            "our_pixels": 11728,
+            "ref_color": "#60617c",
+            "ref_pixels": 12984
+          },
+          {
+            "background": false,
+            "iou": 0.41440770244713165,
+            "mapped": [
+              "#67647b"
+            ],
+            "our_color": "#67647b",
+            "our_pixels": 12026,
+            "ref_color": "#67647b",
+            "ref_pixels": 12654
+          },
+          {
+            "background": false,
+            "iou": 0.4183350895679663,
+            "mapped": [
+              "#6f677b"
+            ],
+            "our_color": "#6f677b",
+            "our_pixels": 12998,
+            "ref_color": "#6f677b",
+            "ref_pixels": 12576
+          },
+          {
+            "background": false,
+            "iou": 0.43102628136520393,
+            "mapped": [
+              "#776a7a"
+            ],
+            "our_color": "#776a7a",
+            "our_pixels": 11548,
+            "ref_color": "#776a7a",
+            "ref_pixels": 12519
+          },
+          {
+            "background": false,
+            "iou": 0.2732828870779977,
+            "mapped": [
+              "#85757f"
+            ],
+            "our_color": "#85757f",
+            "our_pixels": 5641,
+            "ref_color": "#85757f",
+            "ref_pixels": 3109
+          },
+          {
+            "background": false,
+            "iou": 0.34419163369135103,
+            "mapped": [
+              "#7e6d79"
+            ],
+            "our_color": "#7e6d79",
+            "our_pixels": 9619,
+            "ref_color": "#7e6d79",
+            "ref_pixels": 9404
+          },
+          {
+            "background": false,
+            "iou": 0.502108857200241,
+            "mapped": [
+              "#927e83"
+            ],
+            "our_color": "#927e83",
+            "our_pixels": 3589,
+            "ref_color": "#927e83",
+            "ref_pixels": 3890
+          },
+          {
+            "background": false,
+            "iou": 0.25668566418237615,
+            "mapped": [
+              "#857079"
+            ],
+            "our_color": "#857079",
+            "our_pixels": 4538,
+            "ref_color": "#857079",
+            "ref_pixels": 6928
+          },
+          {
+            "background": false,
+            "iou": 0.10655090765588003,
+            "mapped": [
+              "#877079"
+            ],
+            "our_color": "#877079",
+            "our_pixels": 3123,
+            "ref_color": "#877079",
+            "ref_pixels": 2485
+          },
+          {
+            "background": false,
+            "iou": 0.47698666165696035,
+            "mapped": [
+              "#a08887"
+            ],
+            "our_color": "#a08887",
+            "our_pixels": 3611,
+            "ref_color": "#a08887",
+            "ref_pixels": 4251
+          },
+          {
+            "background": false,
+            "iou": 0.12833279794410538,
+            "mapped": [
+              "#907579"
+            ],
+            "our_color": "#907579",
+            "our_pixels": 4116,
+            "ref_color": "#907579",
+            "ref_pixels": 2909
+          },
+          {
+            "background": false,
+            "iou": 0.23074273906554932,
+            "mapped": [
+              "#8d7378"
+            ],
+            "our_color": "#8d7378",
+            "our_pixels": 4689,
+            "ref_color": "#8d7378",
+            "ref_pixels": 6032
+          },
+          {
+            "background": false,
+            "iou": 0.4623392529087569,
+            "mapped": [
+              "#ab918b"
+            ],
+            "our_color": "#ab918b",
+            "our_pixels": 3493,
+            "ref_color": "#ab918b",
+            "ref_pixels": 3671
+          },
+          {
+            "background": false,
+            "iou": 0.15566472213693583,
+            "mapped": [
+              "#9d8180"
+            ],
+            "our_color": "#9d8180",
+            "our_pixels": 2699,
+            "ref_color": "#9d8180",
+            "ref_pixels": 1065
+          },
+          {
+            "background": false,
+            "iou": 0.29641462548810793,
+            "mapped": [
+              "#957578"
+            ],
+            "our_color": "#957578",
+            "our_pixels": 5039,
+            "ref_color": "#957578",
+            "ref_pixels": 5917
+          },
+          {
+            "background": false,
+            "iou": 0.11254901960784314,
+            "mapped": [
+              "#9a7878"
+            ],
+            "our_color": "#9a7878",
+            "our_pixels": 3605,
+            "ref_color": "#9a7878",
+            "ref_pixels": 2069
+          },
+          {
+            "background": false,
+            "iou": 0.26775444697071016,
+            "mapped": [
+              "#9c7977"
+            ],
+            "our_color": "#9c7977",
+            "our_pixels": 3739,
+            "ref_color": "#9c7977",
+            "ref_pixels": 5740
+          },
+          {
+            "background": false,
+            "iou": 0.2316715542521994,
+            "mapped": [
+              "#b49990"
+            ],
+            "our_color": "#b49990",
+            "our_pixels": 1868,
+            "ref_color": "#b49990",
+            "ref_pixels": 1912
+          },
+          {
+            "background": false,
+            "iou": 0.17477696674776966,
+            "mapped": [
+              "#b4978d"
+            ],
+            "our_color": "#b4978d",
+            "our_pixels": 1639,
+            "ref_color": "#b4978d",
+            "ref_pixels": 1258
+          },
+          {
+            "background": false,
+            "iou": 0.32728771640560594,
+            "mapped": [
+              "#bb9f93"
+            ],
+            "our_color": "#bb9f93",
+            "our_pixels": 2573,
+            "ref_color": "#bb9f93",
+            "ref_pixels": 2257
+          },
+          {
+            "background": false,
+            "iou": 0.21322489391796323,
+            "mapped": [
+              "#aa867f"
+            ],
+            "our_color": "#aa867f",
+            "our_pixels": 2143,
+            "ref_color": "#aa867f",
+            "ref_pixels": 1288
+          },
+          {
+            "background": false,
+            "iou": 0.36069489685124867,
+            "mapped": [
+              "#c3a495"
+            ],
+            "our_color": "#c3a495",
+            "our_pixels": 2969,
+            "ref_color": "#c3a495",
+            "ref_pixels": 3297
+          },
+          {
+            "background": false,
+            "iou": 0.1048598949211909,
+            "mapped": [
+              "#a47c77"
+            ],
+            "our_color": "#a47c77",
+            "our_pixels": 3196,
+            "ref_color": "#a47c77",
+            "ref_pixels": 1851
+          },
+          {
+            "background": false,
+            "iou": 0.15798922800718132,
+            "mapped": [
+              "#b0887f"
+            ],
+            "our_color": "#b0887f",
+            "our_pixels": 1832,
+            "ref_color": "#b0887f",
+            "ref_pixels": 1393
+          },
+          {
+            "background": false,
+            "iou": 0.3304,
+            "mapped": [
+              "#c8ab9a"
+            ],
+            "our_color": "#c8ab9a",
+            "our_pixels": 2542,
+            "ref_color": "#c8ab9a",
+            "ref_pixels": 2447
+          },
+          {
+            "background": false,
+            "iou": 0.24785027819929187,
+            "mapped": [
+              "#b59186"
+            ],
+            "our_color": "#b59186",
+            "our_pixels": 1318,
+            "ref_color": "#b59186",
+            "ref_pixels": 1149
+          },
+          {
+            "background": false,
+            "iou": 0.2512649992771433,
+            "mapped": [
+              "#a37b76"
+            ],
+            "our_color": "#a37b76",
+            "our_pixels": 3447,
+            "ref_color": "#a37b76",
+            "ref_pixels": 5208
+          },
+          {
+            "background": false,
+            "iou": 0.23527815468113975,
+            "mapped": [
+              "#cfb09c"
+            ],
+            "our_color": "#cfb09c",
+            "our_pixels": 1952,
+            "ref_color": "#cfb09c",
+            "ref_pixels": 2600
+          },
+          {
+            "background": false,
+            "iou": 0.21495789995047054,
+            "mapped": [
+              "#bc9284"
+            ],
+            "our_color": "#bc9284",
+            "our_pixels": 1258,
+            "ref_color": "#bc9284",
+            "ref_pixels": 1195
+          },
+          {
+            "background": false,
+            "iou": 0.20327476038338657,
+            "mapped": [
+              "#c39b8a"
+            ],
+            "our_color": "#c39b8a",
+            "our_pixels": 1289,
+            "ref_color": "#c39b8a",
+            "ref_pixels": 1724
+          },
+          {
+            "background": false,
+            "iou": 0.35444648663933265,
+            "mapped": [
+              "#ab7e76"
+            ],
+            "our_color": "#ab7e76",
+            "our_pixels": 4479,
+            "ref_color": "#ab7e76",
+            "ref_pixels": 5101
+          },
+          {
+            "background": false,
+            "iou": 0.1795146324054247,
+            "mapped": [
+              "#d2b19c"
+            ],
+            "our_color": "#d2b19c",
+            "our_pixels": 1925,
+            "ref_color": "#d2b19c",
+            "ref_pixels": 1380
+          },
+          {
+            "background": false,
+            "iou": 0.3869784502521779,
+            "mapped": [
+              "#d8b9a2"
+            ],
+            "our_color": "#d8b9a2",
+            "our_pixels": 3292,
+            "ref_color": "#d8b9a2",
+            "ref_pixels": 2758
+          },
+          {
+            "background": false,
+            "iou": 0.20728155339805826,
+            "mapped": [
+              "#c59c8a"
+            ],
+            "our_color": "#c59c8a",
+            "our_pixels": 1360,
+            "ref_color": "#c59c8a",
+            "ref_pixels": 1127
+          },
+          {
+            "background": false,
+            "iou": 0.08908526391210891,
+            "mapped": [
+              "#b08075"
+            ],
+            "our_color": "#b08075",
+            "our_pixels": 3093,
+            "ref_color": "#b08075",
+            "ref_pixels": 1467
+          },
+          {
+            "background": false,
+            "iou": 0.21364046973803072,
+            "mapped": [
+              "#bc8d7d"
+            ],
+            "our_color": "#bc8d7d",
+            "our_pixels": 1499,
+            "ref_color": "#bc8d7d",
+            "ref_pixels": 1188
+          },
+          {
+            "background": false,
+            "iou": 0.2426994550789437,
+            "mapped": [
+              "#b38175"
+            ],
+            "our_color": "#b38175",
+            "our_pixels": 3479,
+            "ref_color": "#b38175",
+            "ref_pixels": 5415
+          },
+          {
+            "background": false,
+            "iou": 0.43543307086614175,
+            "mapped": [
+              "#e1c1a6"
+            ],
+            "our_color": "#e1c1a6",
+            "our_pixels": 4198,
+            "ref_color": "#e1c1a6",
+            "ref_pixels": 4917
+          },
+          {
+            "background": false,
+            "iou": 0.16281179138321997,
+            "mapped": [
+              "#d1a58f"
+            ],
+            "our_color": "#d1a58f",
+            "our_pixels": 1107,
+            "ref_color": "#d1a58f",
+            "ref_pixels": 1457
+          },
+          {
+            "background": false,
+            "iou": 0.22440087145969498,
+            "mapped": [
+              "#d0a690"
+            ],
+            "our_color": "#d0a690",
+            "our_pixels": 1435,
+            "ref_color": "#d0a690",
+            "ref_pixels": 1375
+          },
+          {
+            "background": false,
+            "iou": 0.08386277001270648,
+            "mapped": [
+              "#c08876"
+            ],
+            "our_color": "#c08876",
+            "our_pixels": 2784,
+            "ref_color": "#c08876",
+            "ref_pixels": 1481
+          },
+          {
+            "background": false,
+            "iou": 0.4365152919369787,
+            "mapped": [
+              "#e7caac"
+            ],
+            "our_color": "#e7caac",
+            "our_pixels": 3966,
+            "ref_color": "#e7caac",
+            "ref_pixels": 3784
+          },
+          {
+            "background": false,
+            "iou": 0.30495777717243255,
+            "mapped": [
+              "#ba8475"
+            ],
+            "our_color": "#ba8475",
+            "our_pixels": 4574,
+            "ref_color": "#ba8475",
+            "ref_pixels": 5007
+          },
+          {
+            "background": false,
+            "iou": 0.17488151658767773,
+            "mapped": [
+              "#deb69b"
+            ],
+            "our_color": "#deb69b",
+            "our_pixels": 1234,
+            "ref_color": "#deb69b",
+            "ref_pixels": 1245
+          },
+          {
+            "background": false,
+            "iou": 0.1962025316455696,
+            "mapped": [
+              "#dcb49a"
+            ],
+            "our_color": "#dcb49a",
+            "our_pixels": 1166,
+            "ref_color": "#dcb49a",
+            "ref_pixels": 1291
+          },
+          {
+            "background": false,
+            "iou": 0.1923950056753689,
+            "mapped": [
+              "#d9ad94"
+            ],
+            "our_color": "#d9ad94",
+            "our_pixels": 1184,
+            "ref_color": "#d9ad94",
+            "ref_pixels": 917
+          },
+          {
+            "background": false,
+            "iou": 0.2708113804004215,
+            "mapped": [
+              "#cb957f"
+            ],
+            "our_color": "#cb957f",
+            "our_pixels": 1360,
+            "ref_color": "#cb957f",
+            "ref_pixels": 1052
+          },
+          {
+            "background": false,
+            "iou": 0.23109243697478993,
+            "mapped": [
+              "#cf9981"
+            ],
+            "our_color": "#cf9981",
+            "our_pixels": 1113,
+            "ref_color": "#cf9981",
+            "ref_pixels": 1524
+          },
+          {
+            "background": false,
+            "iou": 0.309494879361222,
+            "mapped": [
+              "#c18674"
+            ],
+            "our_color": "#c18674",
+            "our_pixels": 3228,
+            "ref_color": "#c18674",
+            "ref_pixels": 4316
+          },
+          {
+            "background": false,
+            "iou": 0.3683602771362587,
+            "mapped": [
+              "#f0d3b2"
+            ],
+            "our_color": "#f0d3b2",
+            "our_pixels": 4376,
+            "ref_color": "#f0d3b2",
+            "ref_pixels": 6289
+          },
+          {
+            "background": false,
+            "iou": 0.24494032174364297,
+            "mapped": [
+              "#d59f86"
+            ],
+            "our_color": "#d59f86",
+            "our_pixels": 1402,
+            "ref_color": "#d59f86",
+            "ref_pixels": 997
+          },
+          {
+            "background": false,
+            "iou": 0.40067430883344574,
+            "mapped": [
+              "#c98974"
+            ],
+            "our_color": "#c98974",
+            "our_pixels": 5047,
+            "ref_color": "#c98974",
+            "ref_pixels": 5339
+          },
+          {
+            "background": false,
+            "iou": 0.22772898368883313,
+            "mapped": [
+              "#dcac90"
+            ],
+            "our_color": "#dcac90",
+            "our_pixels": 1076,
+            "ref_color": "#dcac90",
+            "ref_pixels": 881
+          },
+          {
+            "background": false,
+            "iou": 0.20400222345747637,
+            "mapped": [
+              "#e8bb9b"
+            ],
+            "our_color": "#e8bb9b",
+            "our_pixels": 2187,
+            "ref_color": "#e8bb9b",
+            "ref_pixels": 2145
+          },
+          {
+            "background": false,
+            "iou": 0.38755495434562054,
+            "mapped": [
+              "#f6ddba"
+            ],
+            "our_color": "#f6ddba",
+            "our_pixels": 6016,
+            "ref_color": "#f6ddba",
+            "ref_pixels": 6293
+          },
+          {
+            "background": false,
+            "iou": 0.08867403314917127,
+            "mapped": [
+              "#d29076"
+            ],
+            "our_color": "#d29076",
+            "our_pixels": 2713,
+            "ref_color": "#d29076",
+            "ref_pixels": 1228
+          },
+          {
+            "background": false,
+            "iou": 0.31949374903534494,
+            "mapped": [
+              "#d08c73"
+            ],
+            "our_color": "#d08c73",
+            "our_pixels": 3871,
+            "ref_color": "#d08c73",
+            "ref_pixels": 4678
+          },
+          {
+            "background": false,
+            "iou": 0.20921627985200134,
+            "mapped": [
+              "#e0a686"
+            ],
+            "our_color": "#e0a686",
+            "our_pixels": 1565,
+            "ref_color": "#e0a686",
+            "ref_pixels": 2030
+          },
+          {
+            "background": false,
+            "iou": 0.18162335922850253,
+            "mapped": [
+              "#ebc09e"
+            ],
+            "our_color": "#ebc09e",
+            "our_pixels": 1807,
+            "ref_color": "#ebc09e",
+            "ref_pixels": 2604
+          },
+          {
+            "background": false,
+            "iou": 0.17935444579780754,
+            "mapped": [
+              "#efcaa6"
+            ],
+            "our_color": "#efcaa6",
+            "our_pixels": 1793,
+            "ref_color": "#efcaa6",
+            "ref_pixels": 2080
+          },
+          {
+            "background": false,
+            "iou": 0.1672185430463576,
+            "mapped": [
+              "#efcaa7"
+            ],
+            "our_color": "#efcaa7",
+            "our_pixels": 1929,
+            "ref_color": "#efcaa7",
+            "ref_pixels": 2301
+          },
+          {
+            "background": false,
+            "iou": 0.5846274509803921,
+            "mapped": [
+              "#fae5c0"
+            ],
+            "our_color": "#fae5c0",
+            "our_pixels": 5174,
+            "ref_color": "#fae5c0",
+            "ref_pixels": 4928
+          },
+          {
+            "background": false,
+            "iou": 0.14758198999444136,
+            "mapped": [
+              "#dd9d7d"
+            ],
+            "our_color": "#dd9d7d",
+            "our_pixels": 2622,
+            "ref_color": "#dd9d7d",
+            "ref_pixels": 1507
+          },
+          {
+            "background": false,
+            "iou": 0.17269076305220885,
+            "mapped": [
+              "#e4af8e"
+            ],
+            "our_color": "#e4af8e",
+            "our_pixels": 1864,
+            "ref_color": "#e4af8e",
+            "ref_pixels": 1640
+          },
+          {
+            "background": false,
+            "iou": 0.20247046186895812,
+            "mapped": [
+              "#e3a987"
+            ],
+            "our_color": "#e3a987",
+            "our_pixels": 2354,
+            "ref_color": "#e3a987",
+            "ref_pixels": 2124
+          },
+          {
+            "background": false,
+            "iou": 0.3312741312741313,
+            "mapped": [
+              "#dc9878"
+            ],
+            "our_color": "#dc9878",
+            "our_pixels": 5007,
+            "ref_color": "#dc9878",
+            "ref_pixels": 5337
+          },
+          {
+            "background": false,
+            "iou": 0.19528395881766855,
+            "mapped": [
+              "#e7b390"
+            ],
+            "our_color": "#e7b390",
+            "our_pixels": 1556,
+            "ref_color": "#e7b390",
+            "ref_pixels": 2043
+          },
+          {
+            "background": false,
+            "iou": 0.40047426419305343,
+            "mapped": [
+              "#d79073"
+            ],
+            "our_color": "#d79073",
+            "our_pixels": 4674,
+            "ref_color": "#d79073",
+            "ref_pixels": 5366
+          },
+          {
+            "background": false,
+            "iou": 0.22555594775855983,
+            "mapped": [
+              "#e8b794"
+            ],
+            "our_color": "#e8b794",
+            "our_pixels": 1967,
+            "ref_color": "#e8b794",
+            "ref_pixels": 1505
+          },
+          {
+            "background": false,
+            "iou": 0.9931437789876991,
+            "mapped": [
+              "#fdf6dc"
+            ],
+            "our_color": "#fdf6dc",
+            "our_pixels": 9861,
+            "ref_color": "#fdf6dc",
+            "ref_pixels": 9907
+          },
+          {
+            "background": false,
+            "iou": 0.22227314390467462,
+            "mapped": [
+              "#f3d1ac"
+            ],
+            "our_color": "#f3d1ac",
+            "our_pixels": 3218,
+            "ref_color": "#f3d1ac",
+            "ref_pixels": 2116
+          },
+          {
+            "background": false,
+            "iou": 0.2505324298160697,
+            "mapped": [
+              "#f5d8b2"
+            ],
+            "our_color": "#f5d8b2",
+            "our_pixels": 3725,
+            "ref_color": "#f5d8b2",
+            "ref_pixels": 2734
+          },
+          {
+            "background": false,
+            "iou": 0.1411843425894948,
+            "mapped": [
+              "#edc3a0"
+            ],
+            "our_color": "#edc3a0",
+            "our_pixels": 2340,
+            "ref_color": "#edc3a0",
+            "ref_pixels": 1071
+          },
+          {
+            "background": false,
+            "iou": 0.3383113153360138,
+            "mapped": [
+              "#e1a17e"
+            ],
+            "our_color": "#e1a17e",
+            "our_pixels": 3013,
+            "ref_color": "#e1a17e",
+            "ref_pixels": 3977
+          },
+          {
+            "background": false,
+            "iou": 0.37013502779984114,
+            "mapped": [
+              "#948aa3"
+            ],
+            "our_color": "#948aa3",
+            "our_pixels": 7797,
+            "ref_color": "#948aa3",
+            "ref_pixels": 4278
+          },
+          {
+            "background": false,
+            "iou": 0.23361182519280205,
+            "mapped": [
+              "#9a8da2"
+            ],
+            "our_color": "#9a8da2",
+            "our_pixels": 7895,
+            "ref_color": "#9a8da2",
+            "ref_pixels": 11300
+          },
+          {
+            "background": false,
+            "iou": 0.1314804416994198,
+            "mapped": [
+              "#9d8ea2"
+            ],
+            "our_color": "#9d8ea2",
+            "our_pixels": 5826,
+            "ref_color": "#9d8ea2",
+            "ref_pixels": 6265
+          },
+          {
+            "background": false,
+            "iou": 0.204358292157608,
+            "mapped": [
+              "#5e6786"
+            ],
+            "our_color": "#5e6786",
+            "our_pixels": 6191,
+            "ref_color": "#5e6786",
+            "ref_pixels": 3315
+          },
+          {
+            "background": false,
+            "iou": 0.22272797407807438,
+            "mapped": [
+              "#a090a1"
+            ],
+            "our_color": "#a090a1",
+            "our_pixels": 7235,
+            "ref_color": "#a090a1",
+            "ref_pixels": 8614
+          },
+          {
+            "background": false,
+            "iou": 0.15538005923000986,
+            "mapped": [
+              "#676c89"
+            ],
+            "our_color": "#676c89",
+            "our_pixels": 5376,
+            "ref_color": "#676c89",
+            "ref_pixels": 12180
+          },
+          {
+            "background": false,
+            "iou": 0.2841041585697629,
+            "mapped": [
+              "#a592a0"
+            ],
+            "our_color": "#a592a0",
+            "our_pixels": 6923,
+            "ref_color": "#a592a0",
+            "ref_pixels": 6293
+          },
+          {
+            "background": false,
+            "iou": 0.07821302240272501,
+            "mapped": [
+              "#646a88"
+            ],
+            "our_color": "#646a88",
+            "our_pixels": 6244,
+            "ref_color": "#646a88",
+            "ref_pixels": 1986
+          },
+          {
+            "background": false,
+            "iou": 0.12898653437278526,
+            "mapped": [
+              "#6a6e8a"
+            ],
+            "our_color": "#6a6e8a",
+            "our_pixels": 6796,
+            "ref_color": "#6a6e8a",
+            "ref_pixels": 5948
+          },
+          {
+            "background": false,
+            "iou": 0.506676290147961,
+            "mapped": [
+              "#ab949f"
+            ],
+            "our_color": "#ab949f",
+            "our_pixels": 4671,
+            "ref_color": "#ab949f",
+            "ref_pixels": 3679
+          },
+          {
+            "background": false,
+            "iou": 0.14596515558637427,
+            "mapped": [
+              "#6f708c"
+            ],
+            "our_color": "#6f708c",
+            "our_pixels": 6527,
+            "ref_color": "#6f708c",
+            "ref_pixels": 6694
+          },
+          {
+            "background": false,
+            "iou": 0.07709137709137709,
+            "mapped": [
+              "#313e57"
+            ],
+            "our_color": "#313e57",
+            "our_pixels": 6312,
+            "ref_color": "#313e57",
+            "ref_pixels": 2057
+          },
+          {
+            "background": false,
+            "iou": 0.12297414326363974,
+            "mapped": [
+              "#71728c"
+            ],
+            "our_color": "#71728c",
+            "our_pixels": 4507,
+            "ref_color": "#71728c",
+            "ref_pixels": 4570
+          },
+          {
+            "background": false,
+            "iou": 0.1206074297188755,
+            "mapped": [
+              "#36435c"
+            ],
+            "our_color": "#36435c",
+            "our_pixels": 5239,
+            "ref_color": "#36435c",
+            "ref_pixels": 3690
+          },
+          {
+            "background": false,
+            "iou": 0.04883184598415723,
+            "mapped": [
+              "#37445d"
+            ],
+            "our_color": "#37445d",
+            "our_pixels": 8498,
+            "ref_color": "#37445d",
+            "ref_pixels": 1962
+          },
+          {
+            "background": false,
+            "iou": 0.10172555464256368,
+            "mapped": [
+              "#76748e"
+            ],
+            "our_color": "#76748e",
+            "our_pixels": 3583,
+            "ref_color": "#76748e",
+            "ref_pixels": 3121
+          },
+          {
+            "background": false,
+            "iou": 0.13654373666565073,
+            "mapped": [
+              "#3c4962"
+            ],
+            "our_color": "#3c4962",
+            "our_pixels": 10360,
+            "ref_color": "#3c4962",
+            "ref_pixels": 8285
+          },
+          {
+            "background": false,
+            "iou": 0.30938063740228505,
+            "mapped": [
+              "#77758e"
+            ],
+            "our_color": "#77758e",
+            "our_pixels": 4676,
+            "ref_color": "#77758e",
+            "ref_pixels": 4034
+          },
+          {
+            "background": false,
+            "iou": 0.029336604313605234,
+            "mapped": [
+              "#414e67"
+            ],
+            "our_color": "#414e67",
+            "our_pixels": 8532,
+            "ref_color": "#414e67",
+            "ref_pixels": 1538
+          },
+          {
+            "background": false,
+            "iou": 0.1309115179252479,
+            "mapped": [
+              "#414e68"
+            ],
+            "our_color": "#414e68",
+            "our_pixels": 2667,
+            "ref_color": "#414e68",
+            "ref_pixels": 9194
+          },
+          {
+            "background": false,
+            "iou": 0.6024844720496895,
+            "mapped": [
+              "#6d7d99"
+            ],
+            "our_color": "#6d7d99",
+            "our_pixels": 11103,
+            "ref_color": "#6d7d99",
+            "ref_pixels": 11343
+          },
+          {
+            "background": false,
+            "iou": 0.37096403539009537,
+            "mapped": [
+              "#677692"
+            ],
+            "our_color": "#677692",
+            "our_pixels": 11909,
+            "ref_color": "#677692",
+            "ref_pixels": 11954
+          },
+          {
+            "background": false,
+            "iou": 0.5831533477321814,
+            "mapped": [
+              "#b7b4aa"
+            ],
+            "our_color": "#b7b4aa",
+            "our_pixels": 1302,
+            "ref_color": "#b7b4aa",
+            "ref_pixels": 897
+          },
+          {
+            "background": false,
+            "iou": 0.36133341009845127,
+            "mapped": [
+              "#61708b"
+            ],
+            "our_color": "#61708b",
+            "our_pixels": 12041,
+            "ref_color": "#61708b",
+            "ref_pixels": 11604
+          },
+          {
+            "background": false,
+            "iou": 0.33595284872298625,
+            "mapped": [
+              "#b0ada5"
+            ],
+            "our_color": "#b0ada5",
+            "our_pixels": 940,
+            "ref_color": "#b0ada5",
+            "ref_pixels": 1100
+          },
+          {
+            "background": false,
+            "iou": 0.3661345962696603,
+            "mapped": [
+              "#5b6a85"
+            ],
+            "our_color": "#5b6a85",
+            "our_pixels": 11296,
+            "ref_color": "#5b6a85",
+            "ref_pixels": 12069
+          },
+          {
+            "background": false,
+            "iou": 0.302934179222839,
+            "mapped": [
+              "#a9a7a1"
+            ],
+            "our_color": "#a9a7a1",
+            "our_pixels": 771,
+            "ref_color": "#a9a7a1",
+            "ref_pixels": 872
+          },
+          {
+            "background": false,
+            "iou": 0.34939329050678086,
+            "mapped": [
+              "#55647e"
+            ],
+            "our_color": "#55647e",
+            "our_pixels": 14480,
+            "ref_color": "#55647e",
+            "ref_pixels": 11987
+          },
+          {
+            "background": false,
+            "iou": 0.30174563591022446,
+            "mapped": [
+              "#a1a09c"
+            ],
+            "our_color": "#a1a09c",
+            "our_pixels": 838,
+            "ref_color": "#a1a09c",
+            "ref_pixels": 728
+          },
+          {
+            "background": false,
+            "iou": 0.3402483266056921,
+            "mapped": [
+              "#4f5e77"
+            ],
+            "our_color": "#4f5e77",
+            "our_pixels": 14416,
+            "ref_color": "#4f5e77",
+            "ref_pixels": 11814
+          },
+          {
+            "background": false,
+            "iou": 0.3598296664300923,
+            "mapped": [
+              "#999895"
+            ],
+            "our_color": "#999895",
+            "our_pixels": 930,
+            "ref_color": "#999895",
+            "ref_pixels": 986
+          },
+          {
+            "background": false,
+            "iou": 0.34197977257244666,
+            "mapped": [
+              "#495770"
+            ],
+            "our_color": "#495770",
+            "our_pixels": 13528,
+            "ref_color": "#495770",
+            "ref_pixels": 12081
+          },
+          {
+            "background": false,
+            "iou": 0.3625441696113074,
+            "mapped": [
+              "#909190"
+            ],
+            "our_color": "#909190",
+            "our_pixels": 880,
+            "ref_color": "#909190",
+            "ref_pixels": 1048
+          },
+          {
+            "background": false,
+            "iou": 0.24019938729944443,
+            "mapped": [
+              "#435169"
+            ],
+            "our_color": "#435169",
+            "our_pixels": 11383,
+            "ref_color": "#435169",
+            "ref_pixels": 12502
+          },
+          {
+            "background": false,
+            "iou": 0.3052003410059676,
+            "mapped": [
+              "#878989"
+            ],
+            "our_color": "#878989",
+            "our_pixels": 806,
+            "ref_color": "#878989",
+            "ref_pixels": 725
+          },
+          {
+            "background": false,
+            "iou": 0.165188662841245,
+            "mapped": [
+              "#3d4b62"
+            ],
+            "our_color": "#3d4b62",
+            "our_pixels": 8098,
+            "ref_color": "#3d4b62",
+            "ref_pixels": 12005
+          },
+          {
+            "background": false,
+            "iou": 0.3184584178498986,
+            "mapped": [
+              "#7d7f81"
+            ],
+            "our_color": "#7d7f81",
+            "our_pixels": 668,
+            "ref_color": "#7d7f81",
+            "ref_pixels": 632
+          },
+          {
+            "background": false,
+            "iou": 0.13744976251370114,
+            "mapped": [
+              "#36455b"
+            ],
+            "our_color": "#36455b",
+            "our_pixels": 3893,
+            "ref_color": "#36455b",
+            "ref_pixels": 11673
+          },
+          {
+            "background": false,
+            "iou": 0.40993788819875776,
+            "mapped": [
+              "#74777b"
+            ],
+            "our_color": "#74777b",
+            "our_pixels": 767,
+            "ref_color": "#74777b",
+            "ref_pixels": 822
+          },
+          {
+            "background": false,
+            "iou": 0.26886994910785456,
+            "mapped": [
+              "#313e54"
+            ],
+            "our_color": "#313e54",
+            "our_pixels": 8735,
+            "ref_color": "#313e54",
+            "ref_pixels": 11959
+          },
+          {
+            "background": false,
+            "iou": 0.4460352422907489,
+            "mapped": [
+              "#6a6f73"
+            ],
+            "our_color": "#6a6f73",
+            "our_pixels": 601,
+            "ref_color": "#6a6f73",
+            "ref_pixels": 712
+          },
+          {
+            "background": false,
+            "iou": 0.35607652327767336,
+            "mapped": [
+              "#2b384e"
+            ],
+            "our_color": "#2b384e",
+            "our_pixels": 12324,
+            "ref_color": "#2b384e",
+            "ref_pixels": 12202
+          },
+          {
+            "background": false,
+            "iou": 0.38449367088607594,
+            "mapped": [
+              "#60656b"
+            ],
+            "our_color": "#60656b",
+            "our_pixels": 468,
+            "ref_color": "#60656b",
+            "ref_pixels": 407
+          },
+          {
+            "background": false,
+            "iou": 0.3849866560672307,
+            "mapped": [
+              "#253247"
+            ],
+            "our_color": "#253247",
+            "our_pixels": 12234,
+            "ref_color": "#253247",
+            "ref_pixels": 12157
+          },
+          {
+            "background": false,
+            "iou": 0.4695898161244696,
+            "mapped": [
+              "#555b63"
+            ],
+            "our_color": "#555b63",
+            "our_pixels": 532,
+            "ref_color": "#555b63",
+            "ref_pixels": 507
+          },
+          {
+            "background": false,
+            "iou": 0.4011220196353436,
+            "mapped": [
+              "#1f2c40"
+            ],
+            "our_color": "#1f2c40",
+            "our_pixels": 13312,
+            "ref_color": "#1f2c40",
+            "ref_pixels": 12662
+          },
+          {
+            "background": false,
+            "iou": 0.6092233009708737,
+            "mapped": [
+              "#4a515a"
+            ],
+            "our_color": "#4a515a",
+            "our_pixels": 637,
+            "ref_color": "#4a515a",
+            "ref_pixels": 689
+          },
+          {
+            "background": false,
+            "iou": 0.6051316677920324,
+            "mapped": [
+              "#182639"
+            ],
+            "our_color": "#182639",
+            "our_pixels": 11640,
+            "ref_color": "#182639",
+            "ref_pixels": 12132
+          },
+          {
+            "background": false,
+            "iou": 0.6455445544554456,
+            "mapped": [
+              "#3f4650"
+            ],
+            "our_color": "#3f4650",
+            "our_pixels": 396,
+            "ref_color": "#3f4650",
+            "ref_pixels": 435
+          },
+          {
+            "background": true,
+            "iou": null,
+            "mapped": [
+              "none"
+            ],
+            "our_color": "none",
+            "our_pixels": 0,
+            "ref_color": "none",
+            "ref_pixels": 0
+          }
+        ]
+      }
+    },
+    {
+      "ceiling_mismatch": 0.1254340277777778,
+      "flags": null,
+      "groups": [
+        17,
+        9
+      ],
+      "name": "mug_small_detail_high",
+      "pass": false,
+      "paths": [
+        303,
+        303
+      ],
+      "stages_ms": [
+        {
+          "ms": 0.12316700000000001,
+          "stage": "Preprocess"
+        },
+        {
+          "ms": 11.495,
+          "stage": "Classify"
+        },
+        {
+          "ms": 295.1455,
+          "stage": "Segment"
+        },
+        {
+          "ms": 0.456958,
+          "stage": "Trace"
+        },
+        {
+          "ms": 480.799292,
+          "stage": "Smooth"
+        },
+        {
+          "ms": 1.913833,
+          "stage": "Fit"
+        }
+      ],
+      "status": "ok",
+      "total_ms": 791.241292,
+      "vs_reference": {
+        "dims": [
+          192,
+          192
+        ],
+        "max_l2": 291.5904541015625,
+        "mean_iou": 0.8473048993656808,
+        "mean_l2": 2.631105051502042,
+        "mismatch_area": 0.026150173611111112,
+        "p99_l2": 43.931766510009766,
+        "per_color_iou": [
+          {
+            "background": false,
+            "iou": 0.9971782411036213,
+            "mapped": [
+              "#f4efe4",
+              "#dcd5d2",
+              "#e4ded8"
+            ],
+            "our_color": "#f4efe4",
+            "our_pixels": 25486,
+            "ref_color": "#f4efe4",
+            "ref_pixels": 25474
+          },
+          {
+            "background": false,
+            "iou": 0.9656833232992174,
+            "mapped": [
+              "#14110f"
+            ],
+            "our_color": "#14110f",
+            "our_pixels": 1632,
+            "ref_color": "#14110f",
+            "ref_pixels": 1633
+          },
+          {
+            "background": false,
+            "iou": 0.9524158125915081,
+            "mapped": [
+              "#3b2317"
+            ],
+            "our_color": "#3b2317",
+            "our_pixels": 1324,
+            "ref_color": "#3b2317",
+            "ref_pixels": 1343
+          },
+          {
+            "background": false,
+            "iou": 0.992764857881137,
+            "mapped": [
+              "#c9603f",
+              "#b05336",
+              "#b55538"
+            ],
+            "our_color": "#c9603f",
+            "our_pixels": 3845,
+            "ref_color": "#c9603f",
+            "ref_pixels": 3867
+          },
+          {
+            "background": false,
+            "iou": 0.6687817258883249,
+            "mapped": [
+              "#a64d32",
+              "#ac5135",
+              "#a04a30"
+            ],
+            "our_color": "#a04a30",
+            "our_pixels": 771,
+            "ref_color": "#96452d",
+            "ref_pixels": 544
+          },
+          {
+            "background": false,
+            "iou": 0.8497978047371462,
+            "mapped": [
+              "#5a2418"
+            ],
+            "our_color": "#5a2418",
+            "our_pixels": 1501,
+            "ref_color": "#5e291c",
+            "ref_pixels": 1701
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#f2c9a8"
+            ],
+            "our_color": "#f2c9a8",
+            "our_pixels": 188,
+            "ref_color": "#f2c9a8",
+            "ref_pixels": 188
+          },
+          {
+            "background": false,
+            "iou": 0.4594285714285714,
+            "mapped": [
+              "#cdc6d2",
+              "#d3cccb",
+              "#d7d0ce"
+            ],
+            "our_color": "#cdc6d2",
+            "our_pixels": 752,
+            "ref_color": "#bbb4c3",
+            "ref_pixels": 525
+          },
+          {
+            "background": false,
+            "iou": 0.7396937573616019,
+            "mapped": [
+              "#6d5f80"
+            ],
+            "our_color": "#6d5f80",
+            "our_pixels": 1365,
+            "ref_color": "#73687d",
+            "ref_pixels": 1589
+          },
+          {
+            "background": true,
+            "iou": null,
+            "mapped": [
+              "none"
+            ],
+            "our_color": "none",
+            "our_pixels": 0,
+            "ref_color": "none",
+            "ref_pixels": 0
+          }
+        ]
+      },
+      "vs_source": {
+        "dims": [
+          192,
+          192
+        ],
+        "max_l2": 355.078857421875,
+        "mean_iou": 0.367168917368354,
+        "mean_l2": 11.951401522968403,
+        "mismatch_area": 0.12372504340277778,
+        "p99_l2": 93.53608703613281,
+        "per_color_iou": [
+          {
+            "background": false,
+            "iou": 0.7680298859614628,
+            "mapped": [
+              "#f4efe4"
+            ],
+            "our_color": "#f4efe4",
+            "our_pixels": 19794,
+            "ref_color": "#f4efe4",
+            "ref_pixels": 25167
+          },
+          {
+            "background": false,
+            "iou": 0.8856110776640578,
+            "mapped": [
+              "#14110f"
+            ],
+            "our_color": "#14110f",
+            "our_pixels": 1500,
+            "ref_color": "#14110f",
+            "ref_pixels": 1632
+          },
+          {
+            "background": false,
+            "iou": 0.8061088977423638,
+            "mapped": [
+              "#3b2317"
+            ],
+            "our_color": "#3b2317",
+            "our_pixels": 1396,
+            "ref_color": "#3b2317",
+            "ref_pixels": 1324
+          },
+          {
+            "background": false,
+            "iou": 0.8976975405546834,
+            "mapped": [
+              "#c9603f"
+            ],
+            "our_color": "#c9603f",
+            "our_pixels": 3786,
+            "ref_color": "#c9603f",
+            "ref_pixels": 3467
+          },
+          {
+            "background": false,
+            "iou": 0.0,
+            "mapped": [
+              "#a64d32"
+            ],
+            "our_color": "#a64d32",
+            "our_pixels": 12,
+            "ref_color": "#a64d32",
+            "ref_pixels": 33
+          },
+          {
+            "background": false,
+            "iou": 0.5330160618679357,
+            "mapped": [
+              "#5a2418"
+            ],
+            "our_color": "#5a2418",
+            "our_pixels": 1076,
+            "ref_color": "#5a2418",
+            "ref_pixels": 1501
+          },
+          {
+            "background": false,
+            "iou": 0.0,
+            "mapped": [
+              "#ac5135"
+            ],
+            "our_color": "#ac5135",
+            "our_pixels": 0,
+            "ref_color": "#ac5135",
+            "ref_pixels": 16
+          },
+          {
+            "background": false,
+            "iou": 0.0,
+            "mapped": [
+              "#b05336"
+            ],
+            "our_color": "#b05336",
+            "our_pixels": 10,
+            "ref_color": "#b05336",
+            "ref_pixels": 34
+          },
+          {
+            "background": false,
+            "iou": 0.0028089887640449437,
+            "mapped": [
+              "#b55538"
+            ],
+            "our_color": "#b55538",
+            "our_pixels": 13,
+            "ref_color": "#b55538",
+            "ref_pixels": 344
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#f2c9a8"
+            ],
+            "our_color": "#f2c9a8",
+            "our_pixels": 188,
+            "ref_color": "#f2c9a8",
+            "ref_pixels": 188
+          },
+          {
+            "background": false,
+            "iou": 0.19847833278200464,
+            "mapped": [
+              "#cdc6d2"
+            ],
+            "our_color": "#cdc6d2",
+            "our_pixels": 2985,
+            "ref_color": "#cdc6d2",
+            "ref_pixels": 638
+          },
+          {
+            "background": false,
+            "iou": 0.4002932551319648,
+            "mapped": [
+              "#a04a30"
+            ],
+            "our_color": "#a04a30",
+            "our_pixels": 1188,
+            "ref_color": "#a04a30",
+            "ref_pixels": 722
+          },
+          {
+            "background": false,
+            "iou": 0.5898989898989899,
+            "mapped": [
+              "#6d5f80"
+            ],
+            "our_color": "#6d5f80",
+            "our_pixels": 996,
+            "ref_color": "#6d5f80",
+            "ref_pixels": 1365
+          },
+          {
+            "background": false,
+            "iou": 0.1532258064516129,
+            "mapped": [
+              "#d3cccb"
+            ],
+            "our_color": "#d3cccb",
+            "our_pixels": 46,
+            "ref_color": "#d3cccb",
+            "ref_pixels": 97
+          },
+          {
+            "background": false,
+            "iou": 0.0,
+            "mapped": [
+              "#dcd5d2"
+            ],
+            "our_color": "#dcd5d2",
+            "our_pixels": 45,
+            "ref_color": "#dcd5d2",
+            "ref_pixels": 218
+          },
+          {
+            "background": false,
+            "iou": 0.0,
+            "mapped": [
+              "#d7d0ce"
+            ],
+            "our_color": "#d7d0ce",
+            "our_pixels": 25,
+            "ref_color": "#d7d0ce",
+            "ref_pixels": 17
+          },
+          {
+            "background": false,
+            "iou": 0.006702758442897654,
+            "mapped": [
+              "#e4ded8"
+            ],
+            "our_color": "#e4ded8",
+            "our_pixels": 3804,
+            "ref_color": "#e4ded8",
+            "ref_pixels": 101
+          },
+          {
+            "background": true,
+            "iou": null,
+            "mapped": [
+              "none"
+            ],
+            "our_color": "none",
+            "our_pixels": 0,
+            "ref_color": "none",
+            "ref_pixels": 0
+          }
+        ]
+      }
+    },
+    {
+      "ceiling_mismatch": 0.003296875,
+      "flags": null,
+      "groups": [
+        4,
+        4
+      ],
+      "name": "sailboat_4colors",
+      "pass": true,
+      "paths": [
+        14,
+        14
+      ],
+      "stages_ms": [
+        {
+          "ms": 1.186208,
+          "stage": "Preprocess"
+        },
+        {
+          "ms": 71.104208,
+          "stage": "Classify"
+        },
+        {
+          "ms": 8.150457999999999,
+          "stage": "Palette"
+        },
+        {
+          "ms": 272.25841699999995,
+          "stage": "Segment"
+        },
+        {
+          "ms": 2.5110419999999998,
+          "stage": "Trace"
+        },
+        {
+          "ms": 559.756875,
+          "stage": "Smooth"
+        },
+        {
+          "ms": 4.609375,
+          "stage": "Fit"
+        }
+      ],
+      "status": "ok",
+      "total_ms": 920.864959,
+      "vs_reference": {
+        "dims": [
+          800,
+          800
+        ],
+        "max_l2": 0.0,
+        "mean_iou": 1.0,
+        "mean_l2": 0.0,
+        "mismatch_area": 0.0,
+        "p99_l2": 0.0,
+        "per_color_iou": [
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#000000"
+            ],
+            "our_color": "#000000",
+            "our_pixels": 70411,
+            "ref_color": "#000000",
+            "ref_pixels": 70411
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#4f86b5"
+            ],
+            "our_color": "#4f86b5",
+            "our_pixels": 36828,
+            "ref_color": "#4f86b5",
+            "ref_pixels": 36828
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#fdf3c4"
+            ],
+            "our_color": "#fdf3c4",
+            "our_pixels": 43961,
+            "ref_color": "#fdf3c4",
+            "ref_pixels": 43961
+          },
+          {
+            "background": false,
+            "iou": 1.0,
+            "mapped": [
+              "#cfe6f2"
+            ],
+            "our_color": "#cfe6f2",
+            "our_pixels": 24938,
+            "ref_color": "#cfe6f2",
+            "ref_pixels": 24938
+          },
+          {
+            "background": true,
+            "iou": 1.0,
+            "mapped": [
+              "none"
+            ],
+            "our_color": "none",
+            "our_pixels": 463862,
+            "ref_color": "none",
+            "ref_pixels": 463862
+          }
+        ]
+      },
+      "vs_source": {
+        "dims": [
+          800,
+          800
+        ],
+        "max_l2": 139.49551391601562,
+        "mean_iou": 0.9971778298764951,
+        "mean_l2": 0.3088794638296589,
+        "mismatch_area": 0.003296875,
+        "p99_l2": 1.7320507764816284,
+        "per_color_iou": [
+          {
+            "background": false,
+            "iou": 0.9973768539262116,
+            "mapped": [
+              "#000000"
+            ],
+            "our_color": "#000000",
+            "our_pixels": 70456,
+            "ref_color": "#000000",
+            "ref_pixels": 70411
+          },
+          {
+            "background": false,
+            "iou": 0.9931364336476882,
+            "mapped": [
+              "#4f86b5"
+            ],
+            "our_color": "#4f86b5",
+            "our_pixels": 36932,
+            "ref_color": "#4f86b5",
+            "ref_pixels": 36828
+          },
+          {
+            "background": false,
+            "iou": 0.9973385500784786,
+            "mapped": [
+              "#fdf3c4"
+            ],
+            "our_color": "#fdf3c4",
+            "our_pixels": 43844,
+            "ref_color": "#fdf3c4",
+            "ref_pixels": 43961
+          },
+          {
+            "background": false,
+            "iou": 0.998235624348384,
+            "mapped": [
+              "#cfe6f2"
+            ],
+            "our_color": "#cfe6f2",
+            "our_pixels": 24894,
+            "ref_color": "#cfe6f2",
+            "ref_pixels": 24938
+          },
+          {
+            "background": true,
+            "iou": 0.999801687381713,
+            "mapped": [
+              "none"
+            ],
+            "our_color": "none",
+            "our_pixels": 463874,
+            "ref_color": "none",
+            "ref_pixels": 463862
+          }
+        ]
+      }
+    }
+  ],
+  "mode": "command-line",
+  "settings": "Settings { category: None, quality: None, palette: Auto, flatten: Keep, advanced: None, seed: 0, builtin_rng: true }"
+}

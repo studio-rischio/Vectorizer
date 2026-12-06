@@ -1,0 +1,18 @@
+[package]
+name = "vectorizer-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "vectorizer"
+path = "src/main.rs"
+
+[dependencies]
+vectorizer-core = { path = "../vectorizer-core" }
+clap.workspace = true
+anyhow.workspace = true
+rayon.workspace = true
+serde_json.workspace = true
+vectorizer-eval = { path = "../vectorizer-eval" }

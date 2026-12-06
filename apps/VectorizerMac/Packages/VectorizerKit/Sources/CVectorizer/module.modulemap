@@ -1,0 +1,5 @@
+module CVectorizer [system] {
+    header "vectorizer.h"
+    link "vectorizer_ffi"
+    export *
+}

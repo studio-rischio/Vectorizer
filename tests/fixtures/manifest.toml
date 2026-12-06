@@ -1,0 +1,27 @@
+# Settings with which each reference SVG was produced. `vectorizer eval` converts every
+# fixture with these settings unless `--auto` is given.
+#
+# One table per reference SVG stem. Each key is a `vectorizer convert` settings flag
+# without the leading `--`: a string or integer value becomes `--key value`, `true`
+# becomes a bare `--key`. Supported syntax: `[name]` headers, `key = "string"`,
+# `key = 123`, `key = true`, and `#` comments.
+
+[sailboat_4colors]
+type = "blended"
+quality = "high"
+colors = 4
+
+[dial_high_unlimited_colors]
+type = "blended"
+quality = "high"
+flexible = true
+
+[landscape_8colors]
+type = "blended"
+quality = "high"
+colors = 8
+
+[mug_small_detail_high]
+type = "blended"
+quality = "high"
+colors = 9

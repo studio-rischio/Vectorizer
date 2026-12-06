@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 256 310" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-128,-118)">
+        <g transform="matrix(1.0944,0,0,1.0944,10.5073,-17.0217)">
+            <g id="Vectorizer">
+                <path d="M231.15,186.564L230.557,289.217L297.309,124.264L340.595,124.264L222.959,406.047L108.039,124.264L151.325,124.264L216.716,288.124L217.303,186.524C203.246,183.33 192.741,170.747 192.741,155.731C192.741,138.303 206.89,124.154 224.317,124.154C241.745,124.154 255.894,138.303 255.894,155.731C255.894,170.812 245.297,183.439 231.15,186.564ZM224.317,140.821C216.088,140.821 209.408,147.502 209.408,155.731C209.408,163.959 216.088,170.64 224.317,170.64C232.546,170.64 239.227,163.959 239.227,155.731C239.227,147.502 232.546,140.821 224.317,140.821Z" style="fill:white;"/>
+            </g>
+        </g>
+    </g>
+</svg>

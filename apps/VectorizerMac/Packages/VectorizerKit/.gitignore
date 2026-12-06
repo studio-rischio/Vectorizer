@@ -1,0 +1,4 @@
+# Built by Scripts/build-rust.sh
+/Libraries/*.a
+/.build/
+/.swiftpm/

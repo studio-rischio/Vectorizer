@@ -1,0 +1,20 @@
+[package]
+name = "vectorizer-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Raster-to-vector engine: palette, segmentation, tracing, Bayesian contour smoothing, Bezier fitting, export"
+
+[dependencies]
+thiserror.workspace = true
+image.workspace = true
+rayon.workspace = true
+nalgebra.workspace = true
+rand.workspace = true
+rand_xoshiro.workspace = true
+tiny-skia.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+vectorizer-eval = { path = "../vectorizer-eval" }

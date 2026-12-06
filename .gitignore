@@ -1,0 +1,13 @@
+/target
+/build/
+**/.DS_Store
+/apps/**/build/
+/apps/**/.build/
+/apps/**/xcuserdata/
+/apps/**/DerivedData/
+*.xcuserstate
+*~lock~
+
+# Local only: design sources, editor/agent settings
+*.afdesign
+/.claude/
